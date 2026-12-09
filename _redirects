@@ -1,3 +1,5 @@
 # Cloudflare Pages redirect examples. Add real moved URLs here, one per line:
 # /old-tool/ /tools/new-tool/ 301
 # /old-guide/ /blog/new-guide/ 301
+/guides/ /blog/ 301
+/guides/:splat /blog/:splat 301
