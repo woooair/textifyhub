@@ -1,0 +1,16 @@
+{
+  "name": "textifyhub",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "npx serve .",
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

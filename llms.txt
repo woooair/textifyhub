@@ -1,0 +1,15 @@
+# TextifyHub
+
+Privacy-first browser text tools.
+
+## Categories
+- [Case & Text](https://textifyhub.com/categories/case-text/)
+- [Cleaning](https://textifyhub.com/categories/cleaning/)
+- [Encoding & Decoding](https://textifyhub.com/categories/encoding-decoding/)
+- [Formatting](https://textifyhub.com/categories/formatting/)
+- [Developer](https://textifyhub.com/categories/developer/)
+- [SEO](https://textifyhub.com/categories/seo/)
+- [Writing](https://textifyhub.com/categories/writing/)
+- [Generator](https://textifyhub.com/categories/generator/)
+- [Privacy & Security](https://textifyhub.com/categories/privacy-security/)
+- [Lists & Data](https://textifyhub.com/categories/lists-data/)
